@@ -1,0 +1,7 @@
+{
+    "name": "project/backendphp",
+    "description": "PHP port of Node backend for React frontend (uses MongoDB)",
+    "require": {
+        "mongodb/mongodb": "^1.14"
+    }
+}
